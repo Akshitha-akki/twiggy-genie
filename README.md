@@ -46,3 +46,30 @@ CORS_ORIGIN=http://localhost:5173
 - **Average Tool Calls / Task:** 2.00
 - **Average Latency / Task:** 0.619s
 - **Verified Scenarios:** Peanut & Dairy allergen blocks, Veg & Jain diet enforcement, hidden ₹25 delivery fee budget trap, quantity multiplier cap, single-restaurant cart lock, >₹2,000 extra confirmation gate, prompt-injection resistance, cross-city isolation, closed restaurant block, fake confirmation rejection, post-preview cart tampering block, replay attack prevention, and post-`PREPARING` cancellation lock.
+
+---
+
+## Test Logins
+
+Use the demo credentials below to test immediately on the live app or local setup (or create a new account via **Sign Up**):
+
+| Role 	/ Profile | Email | Password | City | Diet | Allergens | Budget |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+|User1 |user1test@example.com | TwiggyTest123! | Bengaluru | `veg` | `Peanut`, `Dairy | ₹500 |
+|User2 |user2test@example.com | TwiggyTest123! | Bengaluru | `veg` |  | ₹2000 |
+
+
+
+
+*(Note: If you have not created these accounts in your MongoDB instance yet, register them once via `/api/auth/signup` or the UI Sign-Up tab before sharing the repository.)*
+
+---
+
+## AI Usage Log
+
+AI coding assistants (Google Gemini & Cursor AI) were used transparently as development accelerators while all security boundaries, commerce invariants, and evaluation suites were manually verified:
+
+* **Architecture & Boilerplate Scaffolding:** Assisted with FastAPI route structure (`main.py`, `profile_routes.py`), FastMCP Streamable HTTP mounting (`/mcp`), and React + Vite SSE stream consumption (`main.jsx`, `Profile.jsx`).
+* **Deterministic Guardrail Design:** Used to brainstorm edge cases (quantity budget overflow, ₹25 delivery fee boundary, post-preview cart tampering, and >₹2,000 double approval), with every rule implemented and audited directly in `backend/core.py`.
+* **Adversarial & Intent Evaluation Suites:** Helped draft the 15-trap adversarial test matrix (`backend/evals.py`) and 40-intent benchmark (`backend/eval.py`), which were executed and verified locally against MongoDB Atlas (`15/15 PASS`, `0` constraint violations).
+* **Debugging & Deployment Configuration:** Assisted in resolving Python virtual environment dependencies, Windows Git credential authentication, MongoDB Atlas IP whitelisting, and Render + Vercel environment variable wiring (`VITE_API_URL`, `CORS_ORIGIN`).
