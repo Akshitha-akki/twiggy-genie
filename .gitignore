@@ -1,0 +1,20 @@
+# Secrets & environment variables
+.env
+backend/.env
+frontend/.env
+*.env.local
+
+# Python environment & cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Node / Vite frontend dependencies & build
+node_modules/
+dist/
+build/
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db

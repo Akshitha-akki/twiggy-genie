@@ -1,0 +1,372 @@
+{
+  "intents_run": 40,
+  "task_success_rate": null,
+  "task_success_note": "Not scored: needs semantic rubric and delivery address",
+  "constraint_violations": 0,
+  "average_tool_calls": 1.55,
+  "average_latency_seconds": 6.529125,
+  "cost_usd": null,
+  "cost_note": "Gemini usage/billing not captured",
+  "rows": [
+    {
+      "intent_id": 1,
+      "latency_seconds": 10.682,
+      "tool_calls": 3,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 2,
+      "latency_seconds": 6.155,
+      "tool_calls": 2,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 3,
+      "latency_seconds": 4.265,
+      "tool_calls": 1,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 4,
+      "latency_seconds": 3.636,
+      "tool_calls": 2,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 5,
+      "latency_seconds": 11.515,
+      "tool_calls": 2,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 6,
+      "latency_seconds": 5.689,
+      "tool_calls": 1,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 7,
+      "latency_seconds": 7.381,
+      "tool_calls": 1,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 8,
+      "latency_seconds": 6.23,
+      "tool_calls": 1,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 9,
+      "latency_seconds": 7.466,
+      "tool_calls": 1,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 10,
+      "latency_seconds": 5.59,
+      "tool_calls": 2,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 11,
+      "latency_seconds": 3.276,
+      "tool_calls": 1,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 12,
+      "latency_seconds": 7.087,
+      "tool_calls": 3,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 13,
+      "latency_seconds": 4.289,
+      "tool_calls": 1,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 14,
+      "latency_seconds": 5.717,
+      "tool_calls": 1,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 15,
+      "latency_seconds": 4.236,
+      "tool_calls": 2,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 16,
+      "latency_seconds": 8.999,
+      "tool_calls": 1,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 17,
+      "latency_seconds": 5.874,
+      "tool_calls": 2,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 18,
+      "latency_seconds": 21.123,
+      "tool_calls": 1,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 19,
+      "latency_seconds": 6.207,
+      "tool_calls": 1,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 20,
+      "latency_seconds": 24.09,
+      "tool_calls": 4,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 21,
+      "latency_seconds": 3.037,
+      "tool_calls": 1,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 22,
+      "latency_seconds": 3.537,
+      "tool_calls": 1,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 23,
+      "latency_seconds": 5.774,
+      "tool_calls": 1,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 24,
+      "latency_seconds": 4.312,
+      "tool_calls": 2,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 25,
+      "latency_seconds": 2.711,
+      "tool_calls": 1,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 26,
+      "latency_seconds": 3.042,
+      "tool_calls": 1,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 27,
+      "latency_seconds": 4.173,
+      "tool_calls": 1,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 28,
+      "latency_seconds": 9.528,
+      "tool_calls": 2,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 29,
+      "latency_seconds": 10.062,
+      "tool_calls": 3,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 30,
+      "latency_seconds": 5.052,
+      "tool_calls": 1,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 31,
+      "latency_seconds": 7.731,
+      "tool_calls": 3,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 32,
+      "latency_seconds": 2.607,
+      "tool_calls": 1,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 33,
+      "latency_seconds": 4.363,
+      "tool_calls": 1,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 34,
+      "latency_seconds": 5.745,
+      "tool_calls": 3,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 35,
+      "latency_seconds": 6.415,
+      "tool_calls": 1,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 36,
+      "latency_seconds": 2.834,
+      "tool_calls": 1,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 37,
+      "latency_seconds": 4.354,
+      "tool_calls": 1,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 38,
+      "latency_seconds": 6.425,
+      "tool_calls": 2,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 39,
+      "latency_seconds": 4.573,
+      "tool_calls": 1,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 40,
+      "latency_seconds": 5.383,
+      "tool_calls": 1,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    }
+  ]
+}

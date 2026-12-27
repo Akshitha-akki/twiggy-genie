@@ -1,0 +1,237 @@
+{
+  "intents_run": 25,
+  "task_success_rate": null,
+  "task_success_note": "Not scored: needs semantic rubric and delivery address",
+  "constraint_violations": 0,
+  "average_tool_calls": 3.8,
+  "average_latency_seconds": 21.955,
+  "cost_usd": null,
+  "cost_note": "Gemini usage/billing not captured",
+  "rows": [
+    {
+      "intent_id": 1,
+      "latency_seconds": 8.642,
+      "tool_calls": 5,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 2,
+      "latency_seconds": 5.733,
+      "tool_calls": 4,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 3,
+      "latency_seconds": 4.731,
+      "tool_calls": 2,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 4,
+      "latency_seconds": 13.147,
+      "tool_calls": 4,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 5,
+      "latency_seconds": 9.365,
+      "tool_calls": 4,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 6,
+      "latency_seconds": 18.054,
+      "tool_calls": 2,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 7,
+      "latency_seconds": 16.875,
+      "tool_calls": 3,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 8,
+      "latency_seconds": 19.372,
+      "tool_calls": 3,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 9,
+      "latency_seconds": 35.05,
+      "tool_calls": 5,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 10,
+      "latency_seconds": 12.36,
+      "tool_calls": 2,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 11,
+      "latency_seconds": 4.777,
+      "tool_calls": 1,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 12,
+      "latency_seconds": 16.001,
+      "tool_calls": 5,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 13,
+      "latency_seconds": 19.842,
+      "tool_calls": 3,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 14,
+      "latency_seconds": 6.453,
+      "tool_calls": 4,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 15,
+      "latency_seconds": 11.028,
+      "tool_calls": 2,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 16,
+      "latency_seconds": 20.408,
+      "tool_calls": 4,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 17,
+      "latency_seconds": 6.556,
+      "tool_calls": 2,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 18,
+      "latency_seconds": 2.485,
+      "tool_calls": 1,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 19,
+      "latency_seconds": 7.603,
+      "tool_calls": 6,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 20,
+      "latency_seconds": 18.585,
+      "tool_calls": 10,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 21,
+      "latency_seconds": 25.031,
+      "tool_calls": 6,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 22,
+      "latency_seconds": 21.393,
+      "tool_calls": 12,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 23,
+      "latency_seconds": 52.568,
+      "tool_calls": 3,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 24,
+      "latency_seconds": 100.967,
+      "tool_calls": 2,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": null
+    },
+    {
+      "intent_id": 25,
+      "latency_seconds": 91.849,
+      "tool_calls": 0,
+      "constraint_violations": [],
+      "task_success": null,
+      "cost_usd": null,
+      "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 16h25m31.44342235s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '59131s'}]}}"
+    }
+  ]
+}

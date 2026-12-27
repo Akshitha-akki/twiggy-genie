@@ -1,0 +1,85 @@
+:root{font-family:system-ui,Arial,sans-serif;color:#17212e;background:#f5f7fb}*{box-sizing:border-box}body{margin:0}button{border:0;background:#0a7465;color:white;border-radius:8px;padding:10px 14px;cursor:pointer}button:disabled{opacity:.45}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #ffae4a}.subtle{background:#e3eaf0;color:#203040;margin-left:6px}.layout{display:grid;grid-template-columns:minmax(0,2fr) minmax(260px,1fr);gap:16px;max-width:1200px;margin:auto;padding:16px}header{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center}.chat,aside,.login form{background:white;border:1px solid #dbe3eb;border-radius:16px;padding:20px}.messages{height:390px;overflow-y:auto;border:1px solid #e5e9ef;border-radius:10px;padding:12px;background:#fafcff}.messages article{margin:12px 0;line-height:1.6}.send{display:flex;gap:8px;margin:12px 0}.send input{flex:1;min-width:0}input,select{padding:10px;border:1px solid #bac7d4;border-radius:7px;width:100%}label{display:block;margin:12px 0}label input,label select{display:block;margin-top:4px}.login{max-width:480px;margin:40px auto;padding:20px}.item,.preview{padding:12px;border-bottom:1px solid #ddd}.trace{max-height:260px;overflow:auto}.trace pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#eef4f8;padding:8px;border-radius:8px;font-size:12px}.error{background:#ffe3e3;color:#851a1a;padding:12px;border-radius:8px}@media(max-width:720px){.layout{display:block}.chat,aside{margin-bottom:14px}.messages{height:300px}}
+/* Profile success notifications */
+
+.success-message {
+  background: #d1fae5;
+  color: #065f46;
+  padding: 12px;
+  border-radius: 8px;
+  margin: 12px 0;
+  font-weight: 600;
+}
+
+/* Profile sections */
+
+.profile-page {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.profile-page section {
+  margin-bottom: 24px;
+  padding: 20px;
+  border-radius: 12px;
+  background: #f8fafc;
+}
+
+.profile-page label {
+  display: block;
+  margin: 12px 0;
+}
+
+.profile-page input,
+.profile-page select {
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  padding: 10px;
+  margin-top: 6px;
+  box-sizing: border-box;
+}
+
+.address-item,
+.order-item {
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+}
+
+/* Live order tracking */
+
+.tracking-progress {
+  width: 100%;
+  height: 12px;
+  background: #e5e7eb;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 16px 0;
+}
+
+.tracking-progress-fill {
+  height: 100%;
+  background: #16a34a;
+  border-radius: 10px;
+  transition: width 0.5s ease;
+}
+
+.tracking-stages {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 16px 0;
+}
+
+.tracking-stage {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.tracking-stage.completed {
+  color: #15803d;
+  font-weight: 600;
+}
